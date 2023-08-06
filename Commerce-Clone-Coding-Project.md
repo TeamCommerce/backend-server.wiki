@@ -1,16 +1,6 @@
-<div align="center">
-<br/>
-
-[//]: # (<a href="https://github.com/InQ-InQ-InQ-InQ-InQ/KUBS"><img src="https://github.com/InQ-InQ-InQ-InQ-InQ/KUBS/assets/112257466/8b22ea99-166f-4a61-ae5d-1da479f1d377" width="99%"/></a>)
-<br/>
-</div>
-<br/>
-
----
-
 ## 🚀&nbsp;&nbsp;Goal
 
-- 실제 [레퍼런스 사이트](https://fittingnote.com/)의 클론 코딩을 바탕으로, 실제 이커머스 비즈니스 서비스 로직 구현
+- 실제 [레퍼런스 사이트](https://fittingnote.com/ (피팅노트))의 클론 코딩을 바탕으로, 실제 이커머스 비즈니스 서비스 로직 구현
 - PR간 테스트 자동화, 테스트 커버리지 100% 목표, API 명세 포함 신뢰성 높은 비즈니스 코드 제공
 - `Release`, `Issue`, `PR`, `Label`, `Project`, `MileStone` 등 Github 버전 관리 기능 최대 활용
 
